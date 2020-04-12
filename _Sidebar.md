@@ -3,3 +3,7 @@
 [环球时报又开始撒谎了！(组图)](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))
 
 [中国各类停工通知刷爆网络：订单泡汤-复工无望！](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))	
+
+[房企集体降价 北京二手房现负资产](https://github.com/amxiy/a/wiki/%E6%88%BF%E4%BC%81%E9%9B%86%E4%BD%93%E9%99%8D%E4%BB%B7-%E5%8C%97%E4%BA%AC%E4%BA%8C%E6%89%8B%E6%88%BF%E7%8E%B0%E8%B4%9F%E8%B5%84%E4%BA%A7)
+
+[上海地产圈“地震”-中海高管被抓-万科华润两人失联](https://github.com/amxiy/a/wiki/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E4%BA%A7%E5%9C%88%E2%80%9C%E5%9C%B0%E9%9C%87%E2%80%9D-%E4%B8%AD%E6%B5%B7%E9%AB%98%E7%AE%A1%E8%A2%AB%E6%8A%93-%E4%B8%87%E7%A7%91%E5%8D%8E%E6%B6%A6%E4%B8%A4%E4%BA%BA%E5%A4%B1%E8%81%94)
