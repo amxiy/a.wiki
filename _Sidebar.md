@@ -1,29 +1,7 @@
-# Overview
-### [Quick start](Quick-start)	 
+# 2020-04-12时讯
 
- [Examples](Examples)	
+ [环球时报又开始撒谎了！(组图)](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))	
 
- [Features](Features)	
-
-# Test Design	
- [Interfaces](Interfaces)	
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
+ [中国各类停工通知刷爆网络：订单泡汤-复工无望！](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))	
 
   
