@@ -1,5 +1,11 @@
 ## **2020/04/13时讯**
 
+[财新记者手记再爆武汉封城前当局隐瞒疫情 文章被删除](https://github.com/amxiy/a/wiki/%E8%B4%A2%E6%96%B0%E8%AE%B0%E8%80%85%E6%89%8B%E8%AE%B0%E5%86%8D%E7%88%86%E6%AD%A6%E6%B1%89%E5%B0%81%E5%9F%8E%E5%89%8D%E5%BD%93%E5%B1%80%E9%9A%90%E7%9E%92%E7%96%AB%E6%83%85-%E6%96%87%E7%AB%A0%E8%A2%AB%E5%88%A0%E9%99%A4)
+
+[官场人心惶惶 一市委书记染疫 近3个月才公开](https://github.com/amxiy/a/wiki/%E5%AE%98%E5%9C%BA%E4%BA%BA%E5%BF%83%E6%83%B6%E6%83%B6-%E4%B8%80%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E6%9F%93%E7%96%AB-%E8%BF%913%E4%B8%AA%E6%9C%88%E6%89%8D%E5%85%AC%E5%BC%80)
+
+[崔永元点评“英国首相病危44万中国人点赞”](https://github.com/amxiy/a/wiki/%E5%B4%94%E6%B0%B8%E5%85%83%E7%82%B9%E8%AF%84%E2%80%9C%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%97%85%E5%8D%B144%E4%B8%87%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%82%B9%E8%B5%9E%E2%80%9D)
+
 [多国政府疫情补贴一览表 中国人所得惨不忍睹](https://github.com/amxiy/a/wiki/%E5%A4%9A%E5%9B%BD%E6%94%BF%E5%BA%9C%E7%96%AB%E6%83%85%E8%A1%A5%E8%B4%B4%E4%B8%80%E8%A7%88%E8%A1%A8-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%89%80%E5%BE%97%E6%83%A8%E4%B8%8D%E5%BF%8D%E7%9D%B9)
 
 [病毒重创中国经济 大量外贸企业被迫停工](https://github.com/amxiy/a/wiki/%E7%97%85%E6%AF%92%E9%87%8D%E5%88%9B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E-%E5%A4%A7%E9%87%8F%E5%A4%96%E8%B4%B8%E4%BC%81%E4%B8%9A%E8%A2%AB%E8%BF%AB%E5%81%9C%E5%B7%A5)
