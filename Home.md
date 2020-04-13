@@ -1,3 +1,11 @@
+## **2020/04/13时讯**
+
+[多国政府疫情补贴一览表 中国人所得惨不忍睹](https://github.com/amxiy/a/wiki/%E5%A4%9A%E5%9B%BD%E6%94%BF%E5%BA%9C%E7%96%AB%E6%83%85%E8%A1%A5%E8%B4%B4%E4%B8%80%E8%A7%88%E8%A1%A8-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%89%80%E5%BE%97%E6%83%A8%E4%B8%8D%E5%BF%8D%E7%9D%B9)
+
+[病毒重创中国经济 大量外贸企业被迫停工](https://github.com/amxiy/a/wiki/%E7%97%85%E6%AF%92%E9%87%8D%E5%88%9B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E-%E5%A4%A7%E9%87%8F%E5%A4%96%E8%B4%B8%E4%BC%81%E4%B8%9A%E8%A2%AB%E8%BF%AB%E5%81%9C%E5%B7%A5)
+
+[华春莹诳称“中国有自由” 美官员回击成经典](https://github.com/amxiy/a/wiki/%E5%8D%8E%E6%98%A5%E8%8E%B9%E8%AF%B3%E7%A7%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%89%E8%87%AA%E7%94%B1%E2%80%9D-%E7%BE%8E%E5%AE%98%E5%91%98%E5%9B%9E%E5%87%BB%E6%88%90%E7%BB%8F%E5%85%B8)
+
 ## **2020/04/12时讯**
 
 [环球时报又开始撒谎了！](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))
