@@ -1,3 +1,15 @@
+**2020/04/15时讯**
+
+[瘟疫有眼 退党脱险](https://github.com/amxiy/a/wiki/%E7%98%9F%E7%96%AB%E6%9C%89%E7%9C%BC-%E9%80%80%E5%85%9A%E8%84%B1%E9%99%A9)
+
+[赴武汉建医院遭拖粮扣津贴 工人叫苦 媒体噤声](https://github.com/amxiy/a/wiki/%E8%B5%B4%E6%AD%A6%E6%B1%89%E5%BB%BA%E5%8C%BB%E9%99%A2%E9%81%AD%E6%8B%96%E7%B2%AE%E6%89%A3%E6%B4%A5%E8%B4%B4-%E5%B7%A5%E4%BA%BA%E5%8F%AB%E8%8B%A6-%E5%AA%92%E4%BD%93%E5%99%A4%E5%A3%B0)
+
+[问甘蔗在各地叫啥遭群讽 人民网尴尬删文](https://github.com/amxiy/a/wiki/%E9%97%AE%E7%94%98%E8%94%97%E5%9C%A8%E5%90%84%E5%9C%B0%E5%8F%AB%E5%95%A5%E9%81%AD%E7%BE%A4%E8%AE%BD-%E4%BA%BA%E6%B0%91%E7%BD%91%E5%B0%B4%E5%B0%AC%E5%88%A0%E6%96%87)
+
+[河北两县紧急封闭 疑疫情再度爆发](https://github.com/amxiy/a/wiki/%E6%B2%B3%E5%8C%97%E4%B8%A4%E5%8E%BF%E7%B4%A7%E6%80%A5%E5%B0%81%E9%97%AD-%E7%96%91%E7%96%AB%E6%83%85%E5%86%8D%E5%BA%A6%E7%88%86%E5%8F%91)
+
+[疫情未减 封群封号 网络言论再受控制](https://github.com/amxiy/a/wiki/%E7%96%AB%E6%83%85%E6%9C%AA%E5%87%8F-%E5%B0%81%E7%BE%A4%E5%B0%81%E5%8F%B7-%E7%BD%91%E7%BB%9C%E8%A8%80%E8%AE%BA%E5%86%8D%E5%8F%97%E6%8E%A7%E5%88%B6)
+
 **2020/04/14时讯**
 
 [谎言是党文化的核心——中共不等于中国](https://github.com/amxiy/a/wiki/%E8%B0%8E%E8%A8%80%E6%98%AF%E5%85%9A%E6%96%87%E5%8C%96%E7%9A%84%E6%A0%B8%E5%BF%83%E2%80%94%E2%80%94%E4%B8%AD%E5%85%B1%E4%B8%8D%E7%AD%89%E4%BA%8E%E4%B8%AD%E5%9B%BD)
@@ -30,15 +42,3 @@
 
 [华春莹诳称“中国有自由” 美官员回击成经典](https://github.com/amxiy/a/wiki/%E5%8D%8E%E6%98%A5%E8%8E%B9%E8%AF%B3%E7%A7%B0%E2%80%9C%E4%B8%AD%E5%9B%BD%E6%9C%89%E8%87%AA%E7%94%B1%E2%80%9D-%E7%BE%8E%E5%AE%98%E5%91%98%E5%9B%9E%E5%87%BB%E6%88%90%E7%BB%8F%E5%85%B8)
 
-
-**2020/04/12时讯**
-
-[环球时报又开始撒谎了！](https://github.com/amxiy/a/wiki/%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%E5%8F%88%E5%BC%80%E5%A7%8B%E6%92%92%E8%B0%8E%E4%BA%86%EF%BC%81(%E7%BB%84%E5%9B%BE))
-
-[各类停工通知刷爆网络：订单泡汤 复工无望！](https://github.com/amxiy/a/wiki/%E5%90%84%E7%B1%BB%E5%81%9C%E5%B7%A5%E9%80%9A%E7%9F%A5%E5%88%B7%E7%88%86%E7%BD%91%E7%BB%9C%EF%BC%9A%E8%AE%A2%E5%8D%95%E6%B3%A1%E6%B1%A4-%E5%A4%8D%E5%B7%A5%E6%97%A0%E6%9C%9B%EF%BC%81)	
-
-[房企集体降价 北京二手房现负资产](https://github.com/amxiy/a/wiki/%E6%88%BF%E4%BC%81%E9%9B%86%E4%BD%93%E9%99%8D%E4%BB%B7-%E5%8C%97%E4%BA%AC%E4%BA%8C%E6%89%8B%E6%88%BF%E7%8E%B0%E8%B4%9F%E8%B5%84%E4%BA%A7)
-
-[上海地产圈“地震” 中海高管被抓 万科华润两人失联](https://github.com/amxiy/a/wiki/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E4%BA%A7%E5%9C%88%E2%80%9C%E5%9C%B0%E9%9C%87%E2%80%9D-%E4%B8%AD%E6%B5%B7%E9%AB%98%E7%AE%A1%E8%A2%AB%E6%8A%93-%E4%B8%87%E7%A7%91%E5%8D%8E%E6%B6%A6%E4%B8%A4%E4%BA%BA%E5%A4%B1%E8%81%94)
-
-[对外国疫情幸灾乐祸的人 根本不知中国将面对什么](https://github.com/amxiy/a/wiki/%E5%AF%B9%E5%A4%96%E5%9B%BD%E7%96%AB%E6%83%85%E5%B9%B8%E7%81%BE%E4%B9%90%E7%A5%B8%E7%9A%84%E4%BA%BA-%E6%A0%B9%E6%9C%AC%E4%B8%8D%E7%9F%A5%E4%B8%AD%E5%9B%BD%E5%B0%86%E9%9D%A2%E5%AF%B9%E4%BB%80%E4%B9%88)
