@@ -1,3 +1,15 @@
+## **2020/04/15时讯**
+
+[瘟疫有眼 退党脱险](https://github.com/amxiy/a/wiki/%E7%98%9F%E7%96%AB%E6%9C%89%E7%9C%BC-%E9%80%80%E5%85%9A%E8%84%B1%E9%99%A9)
+
+[赴武汉建医院遭拖粮扣津贴 工人叫苦 媒体噤声](https://github.com/amxiy/a/wiki/%E8%B5%B4%E6%AD%A6%E6%B1%89%E5%BB%BA%E5%8C%BB%E9%99%A2%E9%81%AD%E6%8B%96%E7%B2%AE%E6%89%A3%E6%B4%A5%E8%B4%B4-%E5%B7%A5%E4%BA%BA%E5%8F%AB%E8%8B%A6-%E5%AA%92%E4%BD%93%E5%99%A4%E5%A3%B0)
+
+[问甘蔗在各地叫啥遭群讽 人民网尴尬删文](https://github.com/amxiy/a/wiki/%E9%97%AE%E7%94%98%E8%94%97%E5%9C%A8%E5%90%84%E5%9C%B0%E5%8F%AB%E5%95%A5%E9%81%AD%E7%BE%A4%E8%AE%BD-%E4%BA%BA%E6%B0%91%E7%BD%91%E5%B0%B4%E5%B0%AC%E5%88%A0%E6%96%87)
+
+[河北两县紧急封闭 疑疫情再度爆发](https://github.com/amxiy/a/wiki/%E6%B2%B3%E5%8C%97%E4%B8%A4%E5%8E%BF%E7%B4%A7%E6%80%A5%E5%B0%81%E9%97%AD-%E7%96%91%E7%96%AB%E6%83%85%E5%86%8D%E5%BA%A6%E7%88%86%E5%8F%91)
+
+[疫情未减 封群封号 网络言论再受控制](https://github.com/amxiy/a/wiki/%E7%96%AB%E6%83%85%E6%9C%AA%E5%87%8F-%E5%B0%81%E7%BE%A4%E5%B0%81%E5%8F%B7-%E7%BD%91%E7%BB%9C%E8%A8%80%E8%AE%BA%E5%86%8D%E5%8F%97%E6%8E%A7%E5%88%B6)
+
 ## **2020/04/14时讯**
 
 [谎言是党文化的核心——中共不等于中国](https://github.com/amxiy/a/wiki/%E8%B0%8E%E8%A8%80%E6%98%AF%E5%85%9A%E6%96%87%E5%8C%96%E7%9A%84%E6%A0%B8%E5%BF%83%E2%80%94%E2%80%94%E4%B8%AD%E5%85%B1%E4%B8%8D%E7%AD%89%E4%BA%8E%E4%B8%AD%E5%9B%BD)
