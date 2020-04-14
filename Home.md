@@ -1,5 +1,9 @@
 ## **2020/04/14时讯**
 
+[谎言是党文化的核心——中共不等于中国](https://github.com/amxiy/a/wiki/%E8%B0%8E%E8%A8%80%E6%98%AF%E5%85%9A%E6%96%87%E5%8C%96%E7%9A%84%E6%A0%B8%E5%BF%83%E2%80%94%E2%80%94%E4%B8%AD%E5%85%B1%E4%B8%8D%E7%AD%89%E4%BA%8E%E4%B8%AD%E5%9B%BD)
+
+[哈尔滨急诊数千人排队挂号 二次爆发真的来了？](https://github.com/amxiy/a/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E6%80%A5%E8%AF%8A%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8E%92%E9%98%9F%E6%8C%82%E5%8F%B7-%E4%BA%8C%E6%AC%A1%E7%88%86%E5%8F%91%E7%9C%9F%E7%9A%84%E6%9D%A5%E4%BA%86%EF%BC%9F)
+
 [中领馆给美国州议长发私信求表扬 被骂脑残](https://github.com/amxiy/a/wiki/%E4%B8%AD%E9%A2%86%E9%A6%86%E7%BB%99%E7%BE%8E%E5%9B%BD%E5%B7%9E%E8%AE%AE%E9%95%BF%E5%8F%91%E7%A7%81%E4%BF%A1%E6%B1%82%E8%A1%A8%E6%89%AC-%E8%A2%AB%E9%AA%82%E8%84%91%E6%AE%8B)
 
 [口罩原料价格2天翻倍 业内人士揭惊人黑幕](https://github.com/amxiy/a/wiki/%E5%8F%A3%E7%BD%A9%E5%8E%9F%E6%96%99%E4%BB%B7%E6%A0%BC2%E5%A4%A9%E7%BF%BB%E5%80%8D-%E4%B8%9A%E5%86%85%E4%BA%BA%E5%A3%AB%E6%8F%AD%E6%83%8A%E4%BA%BA%E9%BB%91%E5%B9%95)
