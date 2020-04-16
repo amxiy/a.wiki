@@ -8,6 +8,8 @@
 
 [哈尔滨市卫健委主任被免 网曝其奸污少女](https://github.com/amxiy/a/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E5%8D%AB%E5%81%A5%E5%A7%94%E4%B8%BB%E4%BB%BB%E8%A2%AB%E5%85%8D-%E7%BD%91%E6%9B%9D%E5%85%B6%E5%A5%B8%E6%B1%A1%E5%B0%91%E5%A5%B3)
 
+[国际社会追责 中宣部紧急通知脱钩](https://github.com/amxiy/a/wiki/%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E8%BF%BD%E8%B4%A3-%E4%B8%AD%E5%AE%A3%E9%83%A8%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E8%84%B1%E9%92%A9)
+
 ## **2020/04/15时讯**
 
 [“小粉红”点燃怒火 500万美国华人面临险境](https://github.com/amxiy/a/wiki/%E2%80%9C%E5%B0%8F%E7%B2%89%E7%BA%A2%E2%80%9D%E7%82%B9%E7%87%83%E6%80%92%E7%81%AB-500%E4%B8%87%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E9%9D%A2%E4%B8%B4%E9%99%A9%E5%A2%83)
