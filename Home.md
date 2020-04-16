@@ -1,3 +1,11 @@
+**2020/04/17时讯**
+
+[方方日记在海外出版引发的轩然大波](https://github.com/amxiy/a/wiki/%E6%96%B9%E6%96%B9%E6%97%A5%E8%AE%B0%E5%9C%A8%E6%B5%B7%E5%A4%96%E5%87%BA%E7%89%88%E5%BC%95%E5%8F%91%E7%9A%84%E8%BD%A9%E7%84%B6%E5%A4%A7%E6%B3%A2)
+
+[福克斯:多个信源证实 新冠病毒来自武汉实验室](https://github.com/amxiy/a/wiki/%E7%A6%8F%E5%85%8B%E6%96%AF:%E5%A4%9A%E4%B8%AA%E4%BF%A1%E6%BA%90%E8%AF%81%E5%AE%9E-%E6%96%B0%E5%86%A0%E7%97%85%E6%AF%92%E6%9D%A5%E8%87%AA%E6%AD%A6%E6%B1%89%E5%AE%9E%E9%AA%8C%E5%AE%A4)
+
+[强令销毁病毒样本 卫健委“三号文”全文曝光](https://github.com/amxiy/a/wiki/%E5%BC%BA%E4%BB%A4%E9%94%80%E6%AF%81%E7%97%85%E6%AF%92%E6%A0%B7%E6%9C%AC-%E5%8D%AB%E5%81%A5%E5%A7%94%E2%80%9C%E4%B8%89%E5%8F%B7%E6%96%87%E2%80%9D%E5%85%A8%E6%96%87%E6%9B%9D%E5%85%89)
+
 ## **2020/04/16时讯**
 
 [传任志强拒写保证书 习怒砸九云杯](https://github.com/amxiy/a/wiki/%E4%BC%A0%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%8B%92%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6-%E4%B9%A0%E6%80%92%E7%A0%B8%E4%B9%9D%E4%BA%91%E6%9D%AF)
