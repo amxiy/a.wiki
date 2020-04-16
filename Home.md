@@ -1,3 +1,13 @@
+## **2020/04/16时讯**
+
+[真是“谭书记”？谭德塞被揭出身非洲马列党高层](https://github.com/amxiy/a/wiki/%E7%9C%9F%E6%98%AF%E2%80%9C%E8%B0%AD%E4%B9%A6%E8%AE%B0%E2%80%9D%EF%BC%9F%E8%B0%AD%E5%BE%B7%E5%A1%9E%E8%A2%AB%E6%8F%AD%E5%87%BA%E8%BA%AB%E9%9D%9E%E6%B4%B2%E9%A9%AC%E5%88%97%E5%85%9A%E9%AB%98%E5%B1%82)
+
+[英澳官员:若中共不赔偿 可考虑没收其海外资产](https://github.com/amxiy/a/wiki/%E8%8B%B1%E6%BE%B3%E5%AE%98%E5%91%98:%E8%8B%A5%E4%B8%AD%E5%85%B1%E4%B8%8D%E8%B5%94%E5%81%BF-%E5%8F%AF%E8%80%83%E8%99%91%E6%B2%A1%E6%94%B6%E5%85%B6%E6%B5%B7%E5%A4%96%E8%B5%84%E4%BA%A7)
+
+[公开起诉政府隐瞒疫情 谭军：必须有人担责](https://github.com/amxiy/a/wiki/%E5%85%AC%E5%BC%80%E8%B5%B7%E8%AF%89%E6%94%BF%E5%BA%9C%E9%9A%90%E7%9E%92%E7%96%AB%E6%83%85-%E8%B0%AD%E5%86%9B%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%9C%89%E4%BA%BA%E6%8B%85%E8%B4%A3)
+
+[哈尔滨市卫健委主任被免 网曝其奸污少女](https://github.com/amxiy/a/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E5%8D%AB%E5%81%A5%E5%A7%94%E4%B8%BB%E4%BB%BB%E8%A2%AB%E5%85%8D-%E7%BD%91%E6%9B%9D%E5%85%B6%E5%A5%B8%E6%B1%A1%E5%B0%91%E5%A5%B3)
+
 ## **2020/04/15时讯**
 
 [“小粉红”点燃怒火 500万美国华人面临险境](https://github.com/amxiy/a/wiki/%E2%80%9C%E5%B0%8F%E7%B2%89%E7%BA%A2%E2%80%9D%E7%82%B9%E7%87%83%E6%80%92%E7%81%AB-500%E4%B8%87%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E9%9D%A2%E4%B8%B4%E9%99%A9%E5%A2%83)
