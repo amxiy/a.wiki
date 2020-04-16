@@ -1,5 +1,9 @@
 ## **2020/04/16时讯**
 
+[传任志强拒写保证书 习怒砸九云杯](https://github.com/amxiy/a/wiki/%E4%BC%A0%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%8B%92%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6-%E4%B9%A0%E6%80%92%E7%A0%B8%E4%B9%9D%E4%BA%91%E6%9D%AF)
+
+[俄罗斯驱逐百万中国人？知情台商：确有此事](https://github.com/amxiy/a/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E9%A9%B1%E9%80%90%E7%99%BE%E4%B8%87%E4%B8%AD%E5%9B%BD%E4%BA%BA%EF%BC%9F%E7%9F%A5%E6%83%85%E5%8F%B0%E5%95%86%EF%BC%9A%E7%A1%AE%E6%9C%89%E6%AD%A4%E4%BA%8B)
+
 [真是“谭书记”？谭德塞被揭出身非洲马列党高层](https://github.com/amxiy/a/wiki/%E7%9C%9F%E6%98%AF%E2%80%9C%E8%B0%AD%E4%B9%A6%E8%AE%B0%E2%80%9D%EF%BC%9F%E8%B0%AD%E5%BE%B7%E5%A1%9E%E8%A2%AB%E6%8F%AD%E5%87%BA%E8%BA%AB%E9%9D%9E%E6%B4%B2%E9%A9%AC%E5%88%97%E5%85%9A%E9%AB%98%E5%B1%82)
 
 [英澳官员:若中共不赔偿 可考虑没收其海外资产](https://github.com/amxiy/a/wiki/%E8%8B%B1%E6%BE%B3%E5%AE%98%E5%91%98:%E8%8B%A5%E4%B8%AD%E5%85%B1%E4%B8%8D%E8%B5%94%E5%81%BF-%E5%8F%AF%E8%80%83%E8%99%91%E6%B2%A1%E6%94%B6%E5%85%B6%E6%B5%B7%E5%A4%96%E8%B5%84%E4%BA%A7)
