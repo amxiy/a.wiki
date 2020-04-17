@@ -1,5 +1,9 @@
 **2020/04/17时讯**
 
+[中国疫情雪上加霜 内蒙古又现黑死病](https://github.com/amxiy/a/wiki/%E4%B8%AD%E5%9B%BD%E7%96%AB%E6%83%85%E9%9B%AA%E4%B8%8A%E5%8A%A0%E9%9C%9C-%E5%86%85%E8%92%99%E5%8F%A4%E5%8F%88%E7%8E%B0%E9%BB%91%E6%AD%BB%E7%97%85)
+
+[武汉死亡病例突增5成 网友：400孤儿说不清了？](https://github.com/amxiy/a/wiki/%E6%AD%A6%E6%B1%89%E6%AD%BB%E4%BA%A1%E7%97%85%E4%BE%8B%E7%AA%81%E5%A2%9E5%E6%88%90-%E7%BD%91%E5%8F%8B%EF%BC%9A400%E5%AD%A4%E5%84%BF%E8%AF%B4%E4%B8%8D%E6%B8%85%E4%BA%86%EF%BC%9F)
+
 [方方日记在海外出版引发的轩然大波](https://github.com/amxiy/a/wiki/%E6%96%B9%E6%96%B9%E6%97%A5%E8%AE%B0%E5%9C%A8%E6%B5%B7%E5%A4%96%E5%87%BA%E7%89%88%E5%BC%95%E5%8F%91%E7%9A%84%E8%BD%A9%E7%84%B6%E5%A4%A7%E6%B3%A2)
 
 [福克斯:多个信源证实 新冠病毒来自武汉实验室](https://github.com/amxiy/a/wiki/%E7%A6%8F%E5%85%8B%E6%96%AF:%E5%A4%9A%E4%B8%AA%E4%BF%A1%E6%BA%90%E8%AF%81%E5%AE%9E-%E6%96%B0%E5%86%A0%E7%97%85%E6%AF%92%E6%9D%A5%E8%87%AA%E6%AD%A6%E6%B1%89%E5%AE%9E%E9%AA%8C%E5%AE%A4)
