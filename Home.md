@@ -1,3 +1,13 @@
+## **2020/04/22时讯**
+
+[当局下发保密要求：谈疫情以散布“谣言”论处](https://github.com/amxiy/a/wiki/%E5%BD%93%E5%B1%80%E4%B8%8B%E5%8F%91%E4%BF%9D%E5%AF%86%E8%A6%81%E6%B1%82%EF%BC%9A%E8%B0%88%E7%96%AB%E6%83%85%E4%BB%A5%E6%95%A3%E5%B8%83%E2%80%9C%E8%B0%A3%E8%A8%80%E2%80%9D%E8%AE%BA%E5%A4%84)
+
+[孙力军落马 网络疯传多名央视女主播被带走](https://github.com/amxiy/a/wiki/%E5%AD%99%E5%8A%9B%E5%86%9B%E8%90%BD%E9%A9%AC-%E7%BD%91%E7%BB%9C%E7%96%AF%E4%BC%A0%E5%A4%9A%E5%90%8D%E5%A4%AE%E8%A7%86%E5%A5%B3%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%B8%A6%E8%B5%B0)
+
+[落马的公安副部长孙力军 迫害法轮功内幕](https://github.com/amxiy/a/wiki/%E8%90%BD%E9%A9%AC%E7%9A%84%E5%85%AC%E5%AE%89%E5%89%AF%E9%83%A8%E9%95%BF%E5%AD%99%E5%8A%9B%E5%86%9B-%E8%BF%AB%E5%AE%B3%E6%B3%95%E8%BD%AE%E5%8A%9F%E5%86%85%E5%B9%95)
+
+[二手房房源增多价格大跌 上千房企注销](https://github.com/amxiy/a/wiki/%E4%BA%8C%E6%89%8B%E6%88%BF%E6%88%BF%E6%BA%90%E5%A2%9E%E5%A4%9A%E4%BB%B7%E6%A0%BC%E5%A4%A7%E8%B7%8C-%E4%B8%8A%E5%8D%83%E6%88%BF%E4%BC%81%E6%B3%A8%E9%94%80)
+
 ## **2020/04/21时讯**
 
 [传朝鲜领导人金正恩命危 手术后生死不明](https://github.com/amxiy/a/wiki/%E4%BC%A0%E6%9C%9D%E9%B2%9C%E9%A2%86%E5%AF%BC%E4%BA%BA%E9%87%91%E6%AD%A3%E6%81%A9%E5%91%BD%E5%8D%B1-%E6%89%8B%E6%9C%AF%E5%90%8E%E7%94%9F%E6%AD%BB%E4%B8%8D%E6%98%8E)
